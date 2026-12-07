@@ -84,7 +84,7 @@
       </section>
       <section>
         <h2>Alamat akun dan token Google</h2>
-        <p>Alamat email akun dan token masuk Google (refresh token) disimpan di ruang data privat aplikasi pada perangkat agar Anda tidak perlu masuk setiap kali memakai Sinkronisasi. Token akses sementara dipakai di memori ketika aplikasi menghubungi layanan Google.</p>
+        <p>Alamat email akun digunakan untuk menampilkan akun yang terhubung. Token masuk Google (refresh token) digunakan untuk meminta akses ke layanan Google Drive. Alamat email dan refresh token disimpan di ruang data privat aplikasi pada perangkat agar Anda tidak perlu masuk setiap kali memakai Sinkronisasi. Token akses sementara dipakai di memori ketika aplikasi menghubungi layanan Google. RuangTulis tidak mengirim alamat email atau token tersebut ke server Miselia Studio.</p>
         <p>Pada Android dan iOS, file token berada di ruang privat aplikasi yang dipisahkan oleh sistem operasi; RuangTulis tidak mengenkripsinya dengan enkripsi aplikasi tersendiri. Pada macOS dan Linux, file dibatasi ke akun pengguna melalui izin file, tetapi tidak dienkripsi oleh RuangTulis. Pada Windows, token dilindungi oleh perlindungan bawaan Windows yang terikat pada akun pengguna.</p>
         <p>Jika Anda memutuskan akun dari dalam aplikasi, RuangTulis menghapus token lokal dan meminta Google mencabut token. Jika permintaan pencabutan tidak berhasil karena koneksi atau layanan Google, Anda dapat mencabut akses dari <a href="https://myaccount.google.com/permissions">pengaturan izin akun Google</a>.</p>
       </section>
