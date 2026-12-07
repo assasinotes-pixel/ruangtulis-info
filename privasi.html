@@ -59,38 +59,65 @@
   </header>
   <main class="wadah">
     <h1>Kebijakan Privasi RuangTulis</h1>
-    <p>Terakhir diperbarui: 6 November 2026. RuangTulis dikembangkan oleh Miselia Studio.</p>
+    <p>RuangTulis dibuat oleh Miselia Studio. Kebijakan ini menjelaskan data yang dipakai aplikasi, tempat data disimpan, dan pilihan yang tersedia bagi Anda.</p>
+    <p><strong>Tanggal berlaku:</strong> 8 Desember 2026.</p>
     <div class="informasi">
       <section>
-        <h2>Data yang disimpan</h2>
-        <p>Naskah, tokoh, dan pengaturan Anda disimpan di perangkat Anda sendiri. Kami tidak mengoperasikan server, tidak memasang pelacak, dan tidak menampilkan iklan. Pengembang tidak dapat melihat naskah Anda. Jika Anda menyalakan sinkronisasi, salinan naskah dikirim ke Google Drive Anda sendiri. Karena itu, halaman Keamanan Data di Google Play mencantumkan "File dan dokumen" sebagai data yang dikirim keluar dari perangkat, sesuai definisi Google.</p>
+        <h2>Akun dan ketersediaan fitur</h2>
+        <p>Anda tidak perlu membuat akun Miselia Studio untuk menggunakan RuangTulis. Akun Google juga tidak wajib; akun itu hanya diperlukan jika Anda memilih Sinkronisasi Google Drive pada versi aplikasi yang menyediakan fitur tersebut.</p>
+        <p>Fitur dan mekanisme keamanan dapat berbeda menurut platform dan versi. Tidak semua fitur yang dijelaskan di sini tersedia pada setiap versi. Versi web beta, misalnya, menyimpan naskah di browser dan belum menyediakan Sinkronisasi Google Drive. Jika suatu menu atau kontrol tidak ada di versi yang Anda gunakan, fitur tersebut mungkin belum tersedia di platform atau versi itu.</p>
+      </section>
+      <section>
+        <h2>Data di perangkat Anda</h2>
+        <p>Pada versi aplikasi yang terpasang, naskah, Bab, tokoh, catatan, riwayat versi, dan pengaturan disimpan di ruang data aplikasi pada perangkat. Pada versi web beta, naskah disimpan di penyimpanan browser yang Anda gunakan. RuangTulis tidak mengirim naskah ke server milik Miselia Studio, tidak menampilkan iklan, dan tidak menggunakan pelacak iklan.</p>
+        <p>Pada versi yang menyediakan Tempat Sampah, menghapus naskah, Bab, tulisan, ide, atau fragmen memindahkannya ke Tempat Sampah agar dapat dipulihkan. Pada versi 1.2.0, isi Tempat Sampah tidak dihapus otomatis dan aplikasi belum menyediakan tindakan untuk menghapusnya secara permanen dari dalam aplikasi. Karena itu, data tersebut tetap tersimpan secara lokal sampai data aplikasi dihapus atau aplikasi dihapus sesuai mekanisme platform. Perilaku versi yang lebih lama dapat berbeda. File cadangan atau ekspor yang disimpan di luar aplikasi harus dihapus terpisah.</p>
       </section>
       <section>
         <h2>Google Drive (opsional)</h2>
-        <p>Jika Anda menghubungkan akun Google, RuangTulis meminta tiga izin: melihat alamat email Anda (hanya untuk ditampilkan di layar Sinkronisasi), dan mengakses <em>hanya berkas yang dibuat oleh RuangTulis sendiri</em> di Google Drive Anda (izin <code>drive.file</code>). RuangTulis tidak dapat membaca berkas lain di Drive Anda.</p>
-        <p>Naskah yang disinkronkan dikirim langsung dari perangkat Anda ke Drive Anda. Tidak ada pihak ketiga, termasuk pengembang, yang menerimanya. Token akses disimpan hanya di perangkat Anda.</p>
-      </section>
-      <section>
-        <h2>Memutus akses</h2>
-        <p>Anda dapat memutuskan koneksi kapan saja lewat menu Sinkronisasi di aplikasi, atau lewat pengaturan akun Google Anda di <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Menghapus folder "RuangTulis" di Drive menghapus salinan cloud.</p>
-      </section>
-      <section>
-        <h2 id="hapus-data">Cara menghapus data Anda</h2>
-        <p>Karena pengembang tidak menyimpan data Anda di server mana pun, semua data berada di bawah kendali Anda sendiri:</p>
+        <p>Sinkronisasi Google Drive v1 hanya berjalan setelah Anda secara sukarela menghubungkan akun Google dan memilih untuk menyinkronkan pada versi yang menyediakan fitur itu. RuangTulis meminta tiga cakupan OAuth:</p>
         <ul>
-        <li><strong>Data di perangkat</strong> (naskah, tokoh, catatan, riwayat versi, pengaturan): hapus naskah dari dalam aplikasi, atau hapus seluruh data dengan menghapus data aplikasi atau mencopot pemasangan RuangTulis.</li>
-        <li><strong>Salinan di Google Drive</strong> (jika sinkronisasi pernah dinyalakan): putuskan koneksi lewat menu Sinkronisasi, lalu hapus folder "RuangTulis" di Google Drive Anda. Salinan tersebut terhapus sesuai aturan Google Drive (termasuk masa simpan di Sampah).</li>
-        <li><strong>Akses akun Google</strong>: cabut izin RuangTulis di <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+          <li><code>openid</code> untuk proses masuk dan mengenali sesi akun Google;</li>
+          <li><code>email</code> untuk membaca alamat akun dan menampilkannya di layar Sinkronisasi; dan</li>
+          <li><code>drive.file</code> untuk membuat dan mengakses file RuangTulis yang Anda gunakan melalui aplikasi di Google Drive. Cakupan ini tidak memberi akses umum ke seluruh Drive Anda.</li>
         </ul>
-        <p>Tidak ada data yang tersisa di pihak pengembang setelah langkah di atas.</p>
+        <p>RuangTulis menyiapkan arsip sinkronisasi pada perangkat, lalu mengirimkannya melalui koneksi HTTPS ke Google Drive akun yang Anda pilih. Google menerima dan menyimpan salinan tersebut sebagai penyedia Google Drive, berdasarkan ketentuan dan kebijakan privasi Google. Miselia Studio tidak menerima isi naskah melalui server pengembang. Salinan di Drive tetap ada saat Anda memutus akun dari RuangTulis; aplikasi tidak menghapusnya secara otomatis.</p>
       </section>
       <section>
-        <h2>Penggunaan data Google</h2>
-        <p>Penggunaan informasi yang diterima dari Google API oleh RuangTulis mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Kebijakan Data Pengguna Layanan API Google</a>, termasuk persyaratan Penggunaan Terbatas.</p>
+        <h2>Alamat akun dan token Google</h2>
+        <p>Alamat email akun dan token masuk Google (refresh token) disimpan di ruang data privat aplikasi pada perangkat agar Anda tidak perlu masuk setiap kali memakai Sinkronisasi. Token akses sementara dipakai di memori ketika aplikasi menghubungi layanan Google.</p>
+        <p>Pada Android dan iOS, file token berada di ruang privat aplikasi yang dipisahkan oleh sistem operasi; RuangTulis tidak mengenkripsinya dengan enkripsi aplikasi tersendiri. Pada macOS dan Linux, file dibatasi ke akun pengguna melalui izin file, tetapi tidak dienkripsi oleh RuangTulis. Pada Windows, token dilindungi oleh perlindungan bawaan Windows yang terikat pada akun pengguna.</p>
+        <p>Jika Anda memutuskan akun dari dalam aplikasi, RuangTulis menghapus token lokal dan meminta Google mencabut token. Jika permintaan pencabutan tidak berhasil karena koneksi atau layanan Google, Anda dapat mencabut akses dari <a href="https://myaccount.google.com/permissions">pengaturan izin akun Google</a>.</p>
+      </section>
+      <section>
+        <h2>Kunci Aplikasi, PIN, dan kode pemulihan</h2>
+        <p>Kunci Aplikasi membantu membatasi orang lain membuka RuangTulis pada perangkat yang sudah terbuka. PIN aplikasi terdiri dari enam angka. Kode pemulihan ditampilkan kepada Anda saat dibuat; RuangTulis menyimpan pemeriksa kode di perangkat, bukan mengirim atau menyimpan kode pemulihan di server.</p>
+        <p>Pada Android, pemeriksaan PIN dan kode pemulihan dilakukan di perangkat. Kunci HMAC yang dipakai untuk memeriksa PIN dan kode pemulihan disimpan oleh Android Keystore, area khusus yang dikelola Android. Ini melindungi pemeriksaan kredensial tersebut, bukan mengenkripsi seluruh database atau naskah. Jika Anda menyalakan opsi pemulihan PIN lewat keamanan perangkat, Android dapat meminta sidik jari/wajah yang didukung atau PIN, pola, maupun sandi kunci layar perangkat. Opsi ini tidak aktif secara bawaan. RuangTulis tidak menerima atau menyimpan kredensial kunci layar tersebut.</p>
+        <p>Jika Anda mengaktifkan buka dengan biometrik, Android menampilkan prompt biometrik sistem. RuangTulis menerima hasil berhasil/gagal dari Android; aplikasi tidak dapat membaca atau menyalin template sidik jari maupun wajah Anda.</p>
+        <p>Kunci Aplikasi adalah pengunci akses ke aplikasi, bukan enkripsi seluruh naskah. Naskah di penyimpanan lokal tidak menjadi terenkripsi hanya karena Kunci Aplikasi aktif. Gunakan kunci layar perangkat dan jaga perangkat Anda.</p>
+      </section>
+      <section>
+        <h2>Cadangan, pemulihan, dan ekspor</h2>
+        <p>Anda dapat memulai cadangan, pemulihan, atau ekspor sendiri. File cadangan JSON dapat berisi naskah dan data terkait, termasuk Bab, tokoh, catatan, serta riwayat versi. File PDF atau DOCX hasil ekspor memuat isi yang Anda pilih untuk diekspor.</p>
+        <p>RuangTulis tidak mengenkripsi file cadangan JSON atau hasil ekspor dengan enkripsi aplikasi. File disimpan pada lokasi yang Anda pilih melalui pemilih file perangkat. Jika Anda memilih layanan awan sebagai lokasi, penyedia layanan tersebut menerima dan menyimpan file menurut ketentuannya. Jaga file cadangan dan hapus salinan yang tidak lagi Anda perlukan.</p>
+        <p>Pemulihan membaca file yang Anda pilih dan menyimpan datanya ke aplikasi pada perangkat. Pemulihan tidak menghapus file sumber secara otomatis.</p>
+      </section>
+      <section>
+        <h2>Menghapus data dan memutus layanan</h2>
+        <ul>
+          <li><strong>Data lokal:</strong> pada versi yang memiliki Tempat Sampah, item yang dihapus tetap dapat dipulihkan dan tidak dihapus otomatis. Versi 1.2.0 belum menyediakan penghapusan permanen dari dalam aplikasi. Untuk menghapus salinan lokal, gunakan kontrol penghapusan data aplikasi atau penyimpanan browser pada platform Anda, atau hapus aplikasi jika sesuai. Langkah itu dapat menghapus seluruh data lokal RuangTulis. File yang sudah diekspor atau dicadangkan harus dihapus terpisah dari lokasi penyimpanannya.</li>
+          <li><strong>Google Drive:</strong> hapus salinan RuangTulis di Google Drive Anda. Jika Drive memindahkannya ke Sampah, data mengikuti masa simpan dan aturan Google Drive; kosongkan Sampah Drive untuk menghapusnya secara permanen. Memutus akun di aplikasi menghapus token lokal dan meminta Google mencabut akses, tetapi tidak menghapus file Drive secara otomatis. Jika permintaan pencabutan gagal, cabut izin melalui setelan akun Google.</li>
+          <li><strong>Izin akun Google:</strong> cabut akses RuangTulis melalui <a href="https://myaccount.google.com/permissions">pengaturan izin akun Google</a>.</li>
+        </ul>
+        <p>Miselia Studio tidak memiliki server yang menyimpan salinan naskah untuk dihapus. Salinan di Google Drive berada di akun Anda dan mengikuti aturan penghapusan Google Drive.</p>
+      </section>
+      <section>
+        <h2>Layanan pihak ketiga</h2>
+        <p>Google menyediakan proses OAuth dan Google Drive ketika Anda memilih Sinkronisasi. Ketika Anda memilih Google Drive atau layanan lain sebagai lokasi file melalui pemilih file sistem, layanan tersebut memproses file sesuai ketentuannya sendiri. RuangTulis tidak menjual naskah atau data pribadi Anda.</p>
+        <p>Penggunaan informasi yang diterima melalui Google API oleh RuangTulis mengikuti <a href="https://developers.google.com/terms/api-services-user-data-policy">Kebijakan Data Pengguna Layanan API Google</a>, termasuk persyaratan Penggunaan Terbatas.</p>
       </section>
       <section>
         <h2>Kontak</h2>
-        <p>Pertanyaan tentang privasi dapat dikirim ke <a href="mailto:support@miseliastudio.com">support@miseliastudio.com</a>.</p>
+        <p>Untuk pertanyaan tentang privasi atau penggunaan data, hubungi <a href="mailto:support@miseliastudio.com">support@miseliastudio.com</a>.</p>
       </section>
     </div>
   </main>
